@@ -1,6 +1,7 @@
 class_name Player extends CharacterBody2D
 
-@export var move_speed: float = 300.0
+@export var move_speed: float = 200.0
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 
 # Called when the node enters the scene tree for the first time.
@@ -10,12 +11,32 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	
-	# Player movement
+	pass
+
+
+func _physics_process(delta: float) -> void:
+	move_player()
+
+	move_and_slide()
+
+
+func move_player() -> void:
 	var horizontal_dir: float = Input.get_axis("move_left", "move_right")
 	var vertical_dir: float = Input.get_axis("move_up", "move_down")
 	var direction := Vector2(horizontal_dir, vertical_dir).normalized()
 	
 	velocity = move_speed * direction
 	
-	move_and_slide()
+	if velocity.x < 0.0:
+		animated_sprite_2d.play("move_left")
+	
+	elif velocity.x > 0.0:
+		animated_sprite_2d.play("move_right")
+		
+	elif velocity.y < 0.0:
+		animated_sprite_2d.play("move_up")
+		
+	elif velocity.y > 0.0:
+		animated_sprite_2d.play("move_down")
+	else: 
+		animated_sprite_2d.stop()
