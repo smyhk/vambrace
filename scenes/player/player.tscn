@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c4s53l1agblu"]
+
+[ext_resource type="Texture2D" uid="uid://cchckl3if7lts" path="res://assets/sprites/characters/player-elf-sprite-sheet.png" id="1_8afob"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dovo2"]
+atlas = ExtResource("1_8afob")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmlin"]
+atlas = ExtResource("1_8afob")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvxji"]
+atlas = ExtResource("1_8afob")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fc23s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dovo2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmlin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lvxji")
+}],
+"loop": 1,
+"name": &"moving_up",
+"speed": 9.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_q41ug"]
+radius = 5.0
+height = 18.0
+
+[node name="Player" type="CharacterBody2D" unique_id=200264780]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2132093026]
+sprite_frames = SubResource("SpriteFrames_fc23s")
+animation = &"moving_up"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=144526092]
+position = Vector2(4, 0)
+shape = SubResource("CapsuleShape2D_q41ug")
+debug_color = Color(0.90641195, 0.17438191, 0.6180206, 0.41960785)
