@@ -1,54 +1,54 @@
 [gd_scene format=3 uid="uid://c4s53l1agblu"]
 
-[ext_resource type="Texture2D" uid="uid://cchckl3if7lts" path="res://assets/sprites/characters/player-elf-sprite-sheet.png" id="1_8afob"]
-[ext_resource type="Script" uid="uid://b024oi0e1thbb" path="res://scenes/characters/elf/elf.gd" id="1_dovo2"]
+[ext_resource type="Script" uid="uid://b024oi0e1thbb" path="res://scenes/characters/player_controller.gd" id="1_3iwst"]
+[ext_resource type="Texture2D" uid="uid://cchckl3if7lts" path="res://assets/sprites/characters/player-elf-sprite-sheet.png" id="2_a05bp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p47bc"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(0, 96, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_75vfm"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(24, 96, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0owmy"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(48, 96, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qek5x"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(0, 144, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5gtgg"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(24, 144, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h17s1"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(48, 144, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_je7p5"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(0, 48, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fm80t"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(24, 48, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gx1jg"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(48, 48, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dovo2"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(0, 0, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gmlin"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(24, 0, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lvxji"]
-atlas = ExtResource("1_8afob")
+atlas = ExtResource("2_a05bp")
 region = Rect2(48, 0, 24, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fc23s"]
@@ -116,11 +116,11 @@ height = 18.0
 
 [node name="Elf" type="CharacterBody2D" unique_id=200264780]
 motion_mode = 1
-script = ExtResource("1_dovo2")
+script = ExtResource("1_3iwst")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2132093026]
 sprite_frames = SubResource("SpriteFrames_fc23s")
-animation = &"move_up"
+animation = &"move_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=144526092]
 position = Vector2(3, 1)
