@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4s53l1agblu"]
 
 [ext_resource type="Texture2D" uid="uid://cchckl3if7lts" path="res://assets/sprites/characters/player-elf-sprite-sheet.png" id="1_8afob"]
-[ext_resource type="Script" uid="uid://b024oi0e1thbb" path="res://scenes/player/player.gd" id="1_dovo2"]
+[ext_resource type="Script" uid="uid://b024oi0e1thbb" path="res://scenes/characters/elf/elf.gd" id="1_dovo2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p47bc"]
 atlas = ExtResource("1_8afob")
@@ -114,7 +114,7 @@ animations = [{
 radius = 5.0
 height = 18.0
 
-[node name="Player" type="CharacterBody2D" unique_id=200264780]
+[node name="Elf" type="CharacterBody2D" unique_id=200264780]
 motion_mode = 1
 script = ExtResource("1_dovo2")
 

@@ -1,4 +1,4 @@
-class_name Player extends CharacterBody2D
+class_name Elf extends CharacterBody2D
 
 @export var move_speed: float = 200.0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
